@@ -3,7 +3,11 @@ Welcome to the parenting wiki!
 ## Triablism
   - [[Antivaxers]]
 
-## Bad advices
+## Good Advices
+- Valoarea Efortului
+  - http://www.boredpanda.com/draw-me-again-improved-skills/?page_numb=3
+
+## Bad Advices
 
 - “Follow your passion” or the similar “Follow your dreams.” I’ve seen this advice lead people into paths in which they could not have productive lives or support themselves or families.
    - https://www.quora.com/What-is-in-your-opinion-the-most-damaging-advice-people-can-give-to-children
