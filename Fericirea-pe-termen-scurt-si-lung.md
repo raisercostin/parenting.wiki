@@ -1,11 +1,11 @@
-<<
+# Intrebare
+
 Se spune ca cei care sunt mai putini cooperanti au nevoie de cel mai mare ajutor... si totusi.....
 1. In ce moment renunti sa lucrezi cu copiii care par ca nu vor sa fie ajutati ?
 2. Sau pana in ce moment continui sa incerci sa ajuti ?
 (grupa de varsta 10-14ani)
 3. si mai ales... cum se comunica cu copiii de 10-14ani atunci cand vrei sa-i convingi ca invatatul nu e deloc in detrimentul lor ??? (fara pedepse, recompense, tipat, etc)
 Orice idee ajutatoare e binevenita.
->> - C.
 
 # Raspunsuri
 
@@ -26,3 +26,7 @@ Exista si metode de training pt **delayed gratification** (amanarea recompensei)
 
 ### Sacrificiul ca Investitie
 Sunt oameni care nativ pica si in capcana reversului. Trag acum tare si cand sa culeaga roadele ceilalti sunt plecati. Sau amana tot pt mai tarziu si apoi cand vine o boala incurabila regreta ca nu au trait viata.
+
+
+# Referinte
+- intrebare https://www.facebook.com/claudia.dumitrascu.5/posts/1504177599663864
