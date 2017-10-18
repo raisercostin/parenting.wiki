@@ -1,0 +1,8 @@
+- [Home]
+- [Patterns]
+  - Fericirea pe termen scurt si lung
+- [Antipatterns]
+  - [Follow your passion]
+  - [Antivaxers]
+- [Principles]
+- [Skills]
