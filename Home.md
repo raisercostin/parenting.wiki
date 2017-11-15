@@ -12,3 +12,6 @@ Welcome to the parenting wiki!
 - “Follow your passion” or the similar “Follow your dreams.” I’ve seen this advice lead people into paths in which they could not have productive lives or support themselves or families.
    - https://www.quora.com/What-is-in-your-opinion-the-most-damaging-advice-people-can-give-to-children
      > I suggest to children that before they set out on a career path, they consider what will happen if they are the 1000th best in the field. If your field is boxing, you will either be completely out of work, be a sparring partner, or (if you are lucky) be running your own gym. (Or, maybe, you’ll be an enforcer for some mob.) If you are a ballet dancer, it is unlikely that you will be performing; you will probably be teaching children how to dance ballet. If your field is physics or math, you will have very good income, have the respect of your neighbors (maybe they’ll think you are a genius), and a good diverse and productive life.
+
+## Commics
+- https://www.boredpanda.com/parenting-comics-yllya/
