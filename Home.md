@@ -22,3 +22,4 @@ Welcome to the parenting wiki!
 - Irina Petrea
   - Şi tu poţi fi Supernanny 1. Cum să-ţi creşti bine copilul
   - Şi tu poţi fi Supernanny 2. Cu copilul la şcoală
+- http://psiholog-recrutare.ro/legile-copilului/
