@@ -17,3 +17,8 @@ Welcome to the parenting wiki!
 
 ## Commics
 - https://www.boredpanda.com/parenting-comics-yllya/
+
+# Resources
+- Irina Petrea
+  - Şi tu poţi fi Supernanny 1. Cum să-ţi creşti bine copilul
+  - Şi tu poţi fi Supernanny 2. Cu copilul la şcoală
