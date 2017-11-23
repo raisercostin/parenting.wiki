@@ -1,0 +1,5 @@
+Stilul de educatie e un pariu pe care oamenii (profesori si parinti) il fac. Din cate imi dau seama indivizii sunt mult prea variati pentru a putea avea o "cea mai buna metoda educativa".
+
+Legat de "tactica viatza fara teme/obligatii/responsabilitati" nu inteleg cum o suita de calitati vor fi dobandite de cineva care nu are un minim de experienta in directia asta. Cum si in ce conditii se va forma harnicia, rezistenta, perseverenta, concentrarea sustinuta, atentia la detalii, lupta cu propriile limite, anduranta, increderea in propriile fortze, intelegerea ca rezultatele si ca ceea ce este perceput in general ca valoros se dobandeste prin munca? Doar din joc? Ce procent din copii are sanse sa se dezvolte asa? Banuiala mea este ca doar un anumit tip de personalitate se va dezvolta cu abordarea asta: un geniu autodidact in momentul in care isi descopera domeniul pentru care are inclinatie.
+
+Din pacate nu cunosc studii statistice legate de metode de educatie.
