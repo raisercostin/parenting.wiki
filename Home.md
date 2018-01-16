@@ -1,6 +1,7 @@
 Welcome to the parenting wiki!
 
 - [[Reguli]]
+- [[Kids Lifestyle]]
 
 ## Triablism
   - [[Antivaxers]]
