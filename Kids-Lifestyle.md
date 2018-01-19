@@ -30,3 +30,4 @@ Should not
 
 # References
 - http://www.thisisinsider.com/how-bill-gates-limits-tech-use-for-his-kids-2018-1
+- https://brightside.me/inspiration-family-and-kids/11-celebrity-parents-whose-children-toe-the-line-389510/
