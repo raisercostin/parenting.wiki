@@ -9,6 +9,9 @@ Welcome to the parenting wiki!
 ## Good Advices
 - Valoarea Efortului
   - http://www.boredpanda.com/draw-me-again-improved-skills/?page_numb=3
+- Mai putine jucarii
+  - am ajuns la concluzia asta din ce am observat: atasamentul pentru obiecte care a dus la lipsa altruismului, plictiseala cu sute de jucarii, neaprecierea lor individuala ci doar ca numar, cantitate si nu calitate
+  - https://www.becomingminimalist.com/why-fewer-toys-will-actually-benefit-your-kids/
 
 ## Bad Advices
 
