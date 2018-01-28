@@ -19,6 +19,10 @@ Welcome to the parenting wiki!
 ## Commics
 - https://www.boredpanda.com/parenting-comics-yllya/
 
+## Atitudinea
+- "Iti place cand esti bun la ceva. Esti mai bun la ceva cand iti place."
+- http://med.stanford.edu/news/all-news/2018/01/positive-attitude-toward-math-predicts-math-achievement-in-kids.html?linkId=47418992
+
 # Resources
 - Irina Petrea
   - Şi tu poţi fi Supernanny 1. Cum să-ţi creşti bine copilul
