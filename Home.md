@@ -31,3 +31,9 @@ Welcome to the parenting wiki!
   - Şi tu poţi fi Supernanny 1. Cum să-ţi creşti bine copilul
   - Şi tu poţi fi Supernanny 2. Cu copilul la şcoală
 - http://psiholog-recrutare.ro/legile-copilului/
+
+# Games
+- learn geometry
+  - euclidthegame - https://kasperpeulen.github.io/
+    - soruces : https://github.com/kasperpeulen/euclidthegame
+  - https://www.geogebra.org/
