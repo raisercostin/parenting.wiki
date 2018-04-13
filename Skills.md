@@ -8,3 +8,7 @@
 
 # Resources
 - prerpare kids for adult life: http://wef.ch/2gonWv0
+
+# From https://www.facebook.com/oneamonic/posts/1403454429759928
+Cunoașterea e în felul în care copilului tău îi sclipesc ochii când îi vorbești de minunile lumii, în bogăția conexiunilor pe care le face și le exprimă coerent în limbaj, în "mușchiul" atenției, în capacitatea de a-și amâna gratificări 
+imediate, în reziliență, cooperare, flexibilitate și adaptabilitate
