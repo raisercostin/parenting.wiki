@@ -34,6 +34,7 @@ Welcome to the parenting wiki!
   - Şi tu poţi fi Supernanny 1. Cum să-ţi creşti bine copilul
   - Şi tu poţi fi Supernanny 2. Cu copilul la şcoală
 - http://psiholog-recrutare.ro/legile-copilului/
+- http://fasingur.info/strictetea-parintilor-este-garantia-viitorului-de-succes-al-copiilor-lasati-excesul-de-gingasie-pentru-pisici/
 
 # Games
 - learn geometry
