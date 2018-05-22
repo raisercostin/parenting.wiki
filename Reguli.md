@@ -25,3 +25,7 @@ O lista cu regulile de baza ce trebuie respectate si care au maxim de impact in 
 - R8 - Maniere
   - Sa nu vorbeasca cu gura plina
   - Sa nu arunce gunoiul pe jos
+
+
+---
+- http://relatii.net/2017/09/01/tragedia-tacuta-despre-care-nu-vorbeste-nimeni-si-care-se-refera-la-copiii-nostri/
