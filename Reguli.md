@@ -29,3 +29,4 @@ O lista cu regulile de baza ce trebuie respectate si care au maxim de impact in 
 
 ---
 - http://relatii.net/2017/09/01/tragedia-tacuta-despre-care-nu-vorbeste-nimeni-si-care-se-refera-la-copiii-nostri/
+- http://mixuldesanatate.ro/pastila-de-creier/impactul-laudei-asupra-copiilor/
