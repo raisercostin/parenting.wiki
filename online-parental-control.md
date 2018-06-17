@@ -4,6 +4,12 @@
   - bad content
   - consume time without any gain: roblox, minecraft, watch bad youtube
 
+# Strategies
+- create three accounts on device
+  - admin - only you have access, only admin installs stuff on any account
+  - projects - access for work, child has always access, always uninstall anything that is not allowed
+  - fun - access for entertainment, child has access if the admin introduces the password, session expires after specific time
+
 # Techniques
 - disable password change
 - control permissions on wifi 
