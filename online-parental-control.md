@@ -5,6 +5,7 @@
   - consume time without any gain: roblox, minecraft, watch bad youtube
 
 # Techniques
+- disable password change
 - control permissions on wifi 
   - windows: https://www.maketecheasier.com/block-wifi-network-windows10/
     ```
