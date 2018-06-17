@@ -4,6 +4,23 @@
   - bad content
   - consume time without any gain: roblox, minecraft, watch bad youtube
 
+# Techniques
+- control permissions on wifi 
+  - windows: https://www.maketecheasier.com/block-wifi-network-windows10/
+    ```
+    rem Disable any wifi
+    netsh wlan add filter permission=denyall networktype=infrastructure
+
+    rem To allow only one specific wifi network
+    netsh wlan add filter permission=allow ssid="Your WiFi Network Name" networktype=infrastructure
+    
+    rem To remove the allowed wifi network
+    netsh wlan delete filter permission=allow ssid="Your WiFi Network Name" networktype=infrastructure
+
+    rem To delete the constraint
+    netsh wlan delete filter permission=denyall networktype=infrastructure
+    ```
+
 # Resources
 - windows 10
   - os support - https://www.joshmoulin.com/windows-10-parental-control-settings/
