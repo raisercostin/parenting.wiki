@@ -20,6 +20,12 @@
     rem To delete the constraint
     netsh wlan delete filter permission=denyall networktype=infrastructure
     ```
+- blacklist sites in `etc/hosts` (https://www.windowsbbs.com/threads/way-to-browse-only-from-a-whitelist.101720/)
+  ```
+  #blocked sites
+  0.0.0.0 youtube.com
+  0.0.0.0 www.youtube.com
+  ```
 
 # Resources
 - windows 10
