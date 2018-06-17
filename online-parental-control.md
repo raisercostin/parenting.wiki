@@ -14,6 +14,9 @@
     rem To allow only one specific wifi network
     netsh wlan add filter permission=allow ssid="Your WiFi Network Name" networktype=infrastructure
     
+    rem Show current settings
+    netsh wlan show filters
+
     rem To remove the allowed wifi network
     netsh wlan delete filter permission=allow ssid="Your WiFi Network Name" networktype=infrastructure
 
