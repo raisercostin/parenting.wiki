@@ -26,3 +26,5 @@
   - os support - https://www.joshmoulin.com/windows-10-parental-control-settings/
 - ios
   - os support - https://www.joshmoulin.com/ios-10-parental-control-settings/
+- linux
+  - https://wiki.archlinux.org/index.php/Parental_Control
