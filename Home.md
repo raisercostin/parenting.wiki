@@ -2,6 +2,7 @@ Welcome to the parenting wiki!
 
 - [[Reguli]]
 - [[Kids Lifestyle]]
+- [[online parental control]]
 
 ## Triablism
   - [[Antivaxers]]
