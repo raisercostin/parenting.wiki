@@ -11,6 +11,10 @@
   - fun - access for entertainment, child has access if the admin introduces the password, session expires after specific time
 
 # Techniques
+- remote control
+  - https://www.spyzie.com/control-android/remote-control-android-phone-tablet.html
+- user profiles
+  - https://www.howtogeek.com/333484/how-to-set-up-multiple-user-profiles-on-android/
 - disable password change
 - control permissions on wifi 
   - windows: https://www.maketecheasier.com/block-wifi-network-windows10/
